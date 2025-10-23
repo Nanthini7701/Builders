@@ -1,0 +1,425 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #000;
+      background-color: #fff;
+    }
+
+    /* -------- NAVBAR -------- */
+    .header-bar {
+      background-color: #0b4b68;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 8%;
+      flex-wrap: wrap;
+    }
+
+    .logo-part {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo-part img {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: white;
+      padding: 5px;
+    }
+
+    .logo-part span {
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #cde6f3;
+    }
+
+    .login-btn a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+    }
+
+    .login-btn a span {
+      color: #ffdf70;
+    }
+    /* ======================================= */
+/* 1. ABOUT US HEADER */
+/* ======================================= */
+.about-hero-section {
+    position: relative;
+    height: 400px; /* Adjust height as needed */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+}
+
+.about-image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.about-header-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    /* Darken and apply a subtle blue tint/overlay */
+   opacity: 0.8;
+}
+.about-header-image1 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    /* Darken and apply a subtle blue tint/overlay */
+   
+}
+
+.about-text-content {
+    position: relative;
+    z-index: 5;
+    padding: 20px;
+    width: 100%;
+    margin-left: 300px;
+    text-align: center;
+    background-color:transparent; /* Slight contrast for text */
+    border-radius: 5px;
+}
+.about-text-content1 {
+    position: relative;
+   z-index: 8;
+    top:150px;
+    left:50px;
+    padding: 20px;
+  
+    text-align: center;
+    background-color:transparent; /* Slight contrast for text */
+    border-radius: 5px;
+}
+
+.about-title-text {
+    font-size: 3em;
+    font-weight: 700;
+    line-height: 1.1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.sub-title {
+    font-weight: 400;
+}
+
+/* ======================================= */
+/* 2. MISSION / VISION / VALUES */
+/* ======================================= */
+.core-values-section {
+    background-color: #fff;
+    padding-top: 50px;
+    margin: 20px;
+}
+
+.core-values-section .section-main-heading {
+    font-size: 1.8em;
+    color: #0d47a1;
+    text-align: center;
+}
+
+.section-tagline {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 40px;
+    color: #666;
+    font-size: 1.05em;
+}
+
+.mvv-image-container {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.mvv-visual {
+    max-width: 350px; /* Constrain the size of the stacked image */
+    width: 100%;
+    height: auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.mvv-detail-area {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.mvv-detail-item {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.detail-item-title {
+    font-size: 1.5em;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #0d47a1;
+}
+
+.detail-item-text {
+    color: #555;
+}
+
+ /* ======================================= */
+/* 4. PORTFOLIO SHOWCASE (What We Bring To Life) */
+/* ======================================= */
+.portfolio-showcase-section {
+    padding: 60px 0;
+    background-color: #f0f0f5;
+}
+
+.portfolio-showcase-section .section-container {
+    padding-top: 0;
+      text-align: center;
+}
+
+.portfolio-showcase-section .section-sub-text {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    color: #555;
+    font-size: 1.1em;
+}
+
+.portfolio-grid-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.portfolio-grid-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.item-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-grid-item:hover .item-image {
+    transform: scale(1.05);
+}
+
+.item-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    text-align: center;
+    padding: 15px 10px;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.stats-data-bar {
+    background-color: #0d47a1;
+    color: #fff;
+    padding: 25px 20px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.stat-unit {
+    text-align: center;
+}
+
+.stat-value {
+    display: block;
+    font-size: 2em;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.stat-label {
+    font-size: 0.9em;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+    /*---------FOOTER-------------*/
+    
+    .footer-main {
+      background-color: #0b4b68;
+      color: #fff;
+      padding: 50px 10%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-col-set {
+      flex: 1 1 220px;
+      margin: 15px;
+    }
+
+    .footer-logo-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    .footer-logo-title img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #fff;
+      padding: 5px;
+    }
+
+    .footer-col-set h4 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .footer-col-set ul {
+      list-style: none;
+    }
+
+    .footer-col-set ul li {
+      margin: 8px 0;
+    }
+
+    .footer-col-set ul li a {
+      text-decoration: none;
+      color: #cfe6f3;
+      transition: 0.3s;
+    }
+
+    .footer-col-set ul li a:hover {
+      color: #fff;
+    }
+
+    .footer-contact p {
+      margin: 8px 0;
+      color: #cfe6f3;
+      line-height: 1.5;
+    }
+
+    .footer-contact i {
+      margin-right: 8px;
+      color: #fff;
+    }
+
+    /* -------- RESPONSIVE DESIGN -------- */
+    @media (max-width: 992px) {
+      .hero-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text {
+        margin-top: 20px;
+      }
+
+      .stats-section {
+        flex-direction: column;
+      }
+      .project-showcase-card, .testimonial-card {
+        flex-direction: column; /* Stack project and testimonial cards */
+        max-width: 700px;
+    }
+
+    .project-details-box, .customer-info-box {
+        padding: 25px;
+    }
+    /* Portfolio Grid */
+    .portfolio-grid-layout {
+        grid-template-columns: repeat(2, 1fr); /* 2x2 grid on tablet */
+    }
+    }
+
+    @media (max-width: 600px) {
+      .header-bar {
+        flex-direction: column;
+        text-align: center;
+      }
+/* About Header */
+    .about-hero-section {
+        height: 300px;
+    }
+    .about-title-text {
+        font-size: 2em;
+    }
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 10px;
+      }
+
+      .stat-item {
+        width: 120px;
+        height: 120px;
+        font-size: 0.9rem;
+      }
+
+      .about-builder h2 {
+        font-size: 1.2rem;
+      }
+       .footer-main {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .footer-col-set {
+        margin: 20px 0;
+      }
+
+      .footer-logo-title {
+        justify-content: center;
+      }
+      .portfolio-grid-layout {
+        grid-template-columns: 1fr; /* Single column portfolio */
+    }
+    }

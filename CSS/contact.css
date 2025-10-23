@@ -1,0 +1,578 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #000;
+      background-color: #fff;
+    }
+
+    /* -------- NAVBAR -------- */
+    .header-bar {
+      background-color: #0b4b68;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 8%;
+      flex-wrap: wrap;
+    }
+
+    .logo-part {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo-part img {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: white;
+      padding: 5px;
+    }
+
+    .logo-part span {
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #cde6f3;
+    }
+
+    .login-btn a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+    }
+
+    .login-btn a span {
+      color: #ffdf70;
+    }
+
+ 
+/* --- Contact Hero Banner Section --- */
+.contact-hero-banner {
+    position: relative; 
+    height: 300px; /* Fixed height for the banner */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+}
+
+/* Image Wrapper and Image Styling (for the HTML <img> background) */
+.banner-image-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1; /* Place image below text/overlay */
+}
+
+.banner-background-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the area */
+    display: block;
+ 
+    opacity: 0.8; 
+}
+
+/* Content Styling (Text) */
+.banner-content {
+    position: relative;
+    z-index: 5; /* Place text above the image/tint */
+}
+
+.banner-title {
+    font-size: 3.5em;
+    font-weight: 700;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Adds contrast for readability */
+}
+
+.banner-subtitle {
+    font-size: 1.5em;
+    font-weight: 400;
+}
+
+/* --- Main Content Section (Form and Info) --- */
+.contact-main-container {
+    padding: 40px 20px;
+}
+
+.contact-content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    gap: 40px; /* Space between the form and the info sidebar */
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Contact Form Area (Left Side) --- */
+.contact-form-area {
+    flex: 2; /* Takes up more space (e.g., 66% width) */
+    padding: 40px;
+    border-right: 1px solid #eee; /* Separator on desktop view */
+}
+
+.form-heading {
+    font-size: 1.8em;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #0d47a1; /* Primary Blue color */
+}
+
+.contact-form-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-label {
+    font-size: 0.9em;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.form-input, .form-textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    width: 100%;
+    transition: border-color 0.3s;
+}
+
+.form-input:focus, .form-textarea:focus {
+    border-color: #0d47a1;
+    outline: none;
+}
+
+.form-textarea {
+    resize: vertical; /* Allows resizing vertically */
+}
+
+.form-submit-btn {
+    align-self: flex-start; /* Aligns button to the left */
+    padding: 10px 30px;
+    background-color: #0d47a1; /* Primary Blue */
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.form-submit-btn:hover {
+    background-color: #1a56ae;
+}
+
+/* --- Contact Information Area (Right Side) --- */
+.contact-info-sidebar {
+    flex: 1; /* Takes up less space (e.g., 33% width) */
+    padding: 40px;
+    background-color: #fefefe;
+    border-radius: 0 8px 8px 0;
+}
+
+.info-heading {
+    font-size: 1.5em;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.info-group {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.info-icon {
+    font-size: 1.2em;
+    color: #0d47a1; /* Primary Blue for icons */
+    margin-right: 15px;
+    padding-top: 3px;
+    width: 25px; 
+    text-align: center;
+}
+
+.info-text-block {
+    flex-grow: 1;
+}
+
+.info-label {
+    font-weight: 600;
+    color: #333;
+    font-size: 1em;
+}
+
+.info-detail {
+    font-size: 0.95em;
+    color: #666;
+    margin-top: 2px;
+}
+
+/* --- Social Media Section --- */
+.social-connect-section {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.social-heading {
+    font-size: 1.2em;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.social-icons-list {
+    display: flex;
+    gap: 15px;
+}
+
+.social-link {
+    font-size: 1.4em;
+    color: #fff;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.3s;
+}
+
+.social-link:hover {
+    opacity: 0.8;
+}
+
+/* Individual Social Media Colors for background circle */
+.instagram-icon { background-color: #E4405F; }
+.facebook-icon { background-color: #3b5998; }
+.youtube-icon { background-color: #FF0000; }
+.linkedin-icon { background-color: #0077B5; }
+
+/* ======================================= */
+/* --- POPUP MODAL STYLES --- */
+/* ======================================= */
+
+.modal-backdrop {
+    /* Hidden by default */
+    display: none; 
+    position: fixed;
+    z-index: 1000; /* High z-index to be on top of everything */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    /* Semi-transparent dark overlay */
+    background-color: rgba(0, 0, 0, 0.6); 
+    /* Centers the modal content */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.modal-backdrop.is-visible {
+    /* Used by JavaScript to show the modal */
+    display: flex;
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    position: relative;
+    /* Initial state for subtle animation */
+    transform: translateY(-50px);
+    transition: transform 0.3s ease-out;
+}
+
+.is-visible .modal-content {
+    transform: translateY(0);
+}
+
+.modal-close-btn {
+    color: #aaa;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.modal-close-btn:hover,
+.modal-close-btn:focus {
+    color: #333;
+}
+
+.modal-icon-container {
+    margin-bottom: 20px;
+}
+
+.modal-check-icon {
+    font-size: 50px;
+    /* Magizh Builders' primary blue color */
+    color: #0d47a1; 
+}
+
+.modal-title {
+    font-size: 2em;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.modal-message {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.modal-message-bold {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #0d47a1;
+    margin-bottom: 20px;
+}
+
+.modal-signature {
+    font-size: 0.9em;
+    color: #777;
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+/* ======================================= */
+/* --- Responsive Adjustments (Media Queries) --- */
+/* ======================================= */
+/* ... all other styles from the previous answer remain the same ... */
+
+    /*---------FOOTER-------------*/
+    
+    .footer-main {
+      background-color: #0b4b68;
+      color: #fff;
+      padding: 50px 10%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-col-set {
+      flex: 1 1 220px;
+      margin: 15px;
+    }
+
+    .footer-logo-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    .footer-logo-title img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #fff;
+      padding: 5px;
+    }
+
+    .footer-col-set h4 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .footer-col-set ul {
+      list-style: none;
+    }
+
+    .footer-col-set ul li {
+      margin: 8px 0;
+    }
+
+    .footer-col-set ul li a {
+      text-decoration: none;
+      color: #cfe6f3;
+      transition: 0.3s;
+    }
+
+    .footer-col-set ul li a:hover {
+      color: #fff;
+    }
+
+    .footer-contact p {
+      margin: 8px 0;
+      color: #cfe6f3;
+      line-height: 1.5;
+    }
+
+    .footer-contact i {
+      margin-right: 8px;
+      color: #fff;
+    }
+
+    /* -------- RESPONSIVE DESIGN -------- */
+    @media (max-width: 992px) {
+      .hero-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text {
+        margin-top: 20px;
+      }
+
+      .stats-section {
+        flex-direction: column;
+      }
+      .contact-content-wrapper {
+        flex-direction: column; /* Stacks the form and info vertically */
+        gap: 0;
+    }
+
+    .contact-form-area {
+        border-right: none;
+        border-bottom: 1px solid #eee; /* Separator when stacked */
+        padding-bottom: 30px;
+        border-radius: 8px 8px 0 0; /* Adjust border radius for top section */
+    }
+
+    .contact-info-sidebar {
+        padding: 30px 40px;
+        border-radius: 0 0 8px 8px; /* Adjust border radius for bottom section */
+    }
+
+    .banner-title {
+        font-size: 2.8em;
+    }
+
+    .banner-subtitle {
+        font-size: 1.3em;
+    }
+    }
+
+    @media (max-width: 600px) {
+      .header-bar {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 10px;
+      }
+
+      .stat-item {
+        width: 120px;
+        height: 120px;
+        font-size: 0.9rem;
+      }
+
+      .about-builder h2 {
+        font-size: 1.2rem;
+      }
+       .footer-main {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .footer-col-set {
+        margin: 20px 0;
+      }
+
+      .footer-logo-title {
+        justify-content: center;
+      }
+      /* Mobile Devices: Further reduce padding and font sizes */
+    .contact-hero-banner {
+        height: 200px;
+    }
+    
+    .banner-title {
+        font-size: 2em;
+    }
+
+    .banner-subtitle {
+        font-size: 1em;
+    }
+
+    .contact-main-container {
+        padding: 20px 10px;
+    }
+
+    .contact-form-area, .contact-info-sidebar {
+        padding: 20px;
+    }
+
+    .form-heading {
+        font-size: 1.5em;
+        margin-bottom: 20px;
+    }
+
+    .info-heading {
+        font-size: 1.3em;
+    }
+
+    .info-group {
+        margin-bottom: 15px;
+    }
+
+    .social-connect-section {
+        margin-top: 30px;
+    }
+    }

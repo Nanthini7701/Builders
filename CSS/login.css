@@ -1,0 +1,150 @@
+/* --- Global Reset and Setup --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Main Layout Container --- */
+.content-panel {
+    display: flex;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    max-width: 900px; 
+    width: 90%;
+    overflow: hidden;
+}
+
+/* --- Left Section: Illustration --- */
+.illustration-area {
+    flex: 1.2; /* Takes up 55-60% of the width */
+    position: relative;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff; 
+}
+
+.site-logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #4a69bd; /* Color matching the logo in the image */
+}
+
+.main-illustration {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* --- Right Section: Form --- */
+.form-area {
+    flex: 0.8; /* Takes up 40-45% of the width */
+    padding: 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-title-heading {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+/* --- Form Input Fields --- */
+.input-group-field {
+    margin-bottom: 30px;
+}
+
+.input-label {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px 15px; 
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.input-field:focus {
+    border-color: #283593;
+}
+
+/* --- Forgot Password Link --- */
+.password-forgot-link {
+    margin-bottom: 30px;
+    text-align: right;
+    font-size: 0.9rem;
+}
+
+.forgot-link-text {
+    color: #6a6a6a;
+    text-decoration: none;
+}
+
+.forgot-link-text:hover {
+    text-decoration: underline;
+}
+
+/* --- Submit Button --- */
+.submit-button {
+    width: 100%;
+    padding: 12px 0;
+    background-color: #283593; /* Dark blue color from the image */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #3949ab;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 850px) {
+    .content-panel {
+        flex-direction: column; 
+        max-width: 400px;
+    }
+
+    .illustration-area {
+        flex: none; 
+        padding: 10px;
+    }
+
+    .form-area {
+        flex: none; 
+        padding: 30px;
+    }
+
+    .main-illustration {
+        max-height: 200px; /* Smaller image on mobile */
+    }
+}

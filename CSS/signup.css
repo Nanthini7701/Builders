@@ -1,0 +1,150 @@
+/* --- Global Reset and Setup --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; /* Use a common font */
+}
+
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Full viewport height */
+}
+
+/* --- Main Layout Container --- */
+.card-container {
+    display: flex;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 1200px; /* Max width matching the typical desktop view */
+    width: 90%;
+    overflow: hidden;
+}
+
+/* --- Left Section: Graphic --- */
+.construction-graphic {
+    flex: 1.2; /* Takes up slightly more space for the image */
+    position: relative;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f7f7f7; /* Slight background for graphic area */
+}
+
+.logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #4a69bd; /* Color matching a typical construction blue/grey */
+}
+
+.graphic-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Right Section: Form Content --- */
+.form-content {
+    flex: 0.8; /* Takes up the remaining space */
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* --- Form Elements --- */
+.form-group {
+    margin-bottom: 20px;
+    position: relative; /* For label positioning */
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    color: #555;
+    position: absolute;
+    top: -10px; /* Position above the input */
+    left: 15px;
+    background-color: #fff;
+    padding: 0 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px 15px; /* Larger padding to match the image */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #4a69bd;
+}
+
+/* --- Checkbox Group --- */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    font-size: 0.9rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 10px;
+    /* Custom styling for the checkbox if needed */
+}
+
+/* --- Register Button --- */
+.register-button {
+    width: 100%;
+    padding: 12px 0;
+    background-color: #283593; /* Dark blue color from the image */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.register-button:hover {
+    background-color: #3949ab;
+}
+
+/* --- Responsive Design for smaller screens --- */
+@media (max-width: 768px) {
+    .card-container {
+        flex-direction: column; /* Stack image and form vertically */
+        max-width: 400px;
+    }
+
+    .construction-graphic {
+        flex: none; /* Disable flex sizing */
+        padding: 10px;
+        border-radius: 15px 15px 0 0;
+    }
+
+    .form-content {
+        flex: none; /* Disable flex sizing */
+        padding: 30px;
+    }
+
+    .construction-graphic img {
+        max-height: 250px; /* Reduce image size on mobile */
+    }
+}

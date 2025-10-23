@@ -1,0 +1,544 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #000;
+      background-color: #fff;
+    }
+
+    /* -------- NAVBAR -------- */
+    .header-bar {
+      background-color: #0b4b68;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 8%;
+      flex-wrap: wrap;
+    }
+
+    .logo-part {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo-part img {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: white;
+      padding: 5px;
+    }
+
+    .logo-part span {
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #cde6f3;
+    }
+
+    .login-btn a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+    }
+
+    .login-btn a span {
+      color: #ffdf70;
+    }
+/* ======================================= */
+/* 1. HERO/BANNER UTILITIES (for both About & Career) */
+/* ======================================= */
+.about-us-hero-section,
+.career-page-banner {
+    position: relative;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    margin-bottom: 50px; /* Space after the banner */
+}
+
+.hero-media-wrapper,
+.banner-media-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.hero-background-image,
+.banner-background-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  
+}
+
+.blue-image-overlay-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #1a237e; /* Deep primary blue color */
+    opacity: 0.5; /* Control the strength of the blue tint */
+    mix-blend-mode: multiply;
+}
+
+/* --- About Us Specific Text --- */
+.hero-text-content {
+    position: relative;
+    z-index: 5;
+    color: #fff;
+}
+.hero-title-text {
+    font-size: 3em;
+    font-weight: 700;
+    line-height: 1.1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.hero-sub-title {
+    font-weight: 400;
+}
+
+/* --- Career Specific Text (Based on career1.jpg) --- */
+.career-banner-text {
+    position: relative;
+    z-index: 5;
+   
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.career-subtitle {
+    font-size: 1.2em;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.career-main-title {
+    font-size: 4em;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.career-subtitle-bottom {
+    font-size: 1.5em;
+    font-weight: 500;
+}
+
+
+/* ======================================= */
+/* 2. JOB OPENINGS SECTION */
+/* ======================================= */
+.job-openings-section {
+    padding: 50px 0 80px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.hr-contact-name {
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: 600;
+    margin-bottom: 40px;
+    color: #0d47a1;
+}
+
+.jobs-grid-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.job-position-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 30px 20px;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.job-position-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.job-icon-top {
+    font-size: 3.5em;
+    color: #0d47a1;
+    margin-bottom: 15px;
+}
+
+.job-title {
+    font-size: 1.4em;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1a237e;
+}
+
+.job-location {
+    font-size: 1em;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.apply-job-btn {
+    display: inline-block;
+    padding: 10px 30px;
+    background-color: #0d47a1;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.apply-job-btn:hover {
+    background-color: #1a56ae;
+    transform: scale(1.05);
+}
+
+    /* ===== Banner ===== */
+    .career-page-banner {
+      position: relative;
+      text-align: center;
+      color: #fff;
+    }
+    .banner-media-wrapper img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+    }
+    .blue-image-overlay-effect {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,80,0.4);
+    }
+    .career-banner-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .career-subtitle, .career-subtitle-bottom {
+      font-size: 18px;
+      margin: 5px 0;
+    }
+    .career-main-title {
+      font-size: 48px;
+      margin: 10px 0;
+      font-weight: 700;
+    }
+
+    /* ===== Job Section ===== */
+    .job-openings-section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .site-container {
+      max-width: 1200px;
+      margin: auto;
+    }
+    .section-title-large {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    .section-tagline-small {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    .jobs-grid-wrapper {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+    .job-position-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      padding: 30px 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .job-position-card:hover {
+      transform: translateY(-5px);
+    }
+    .job-icon-top i {
+      font-size: 35px;
+      color: #2b4eff;
+      margin-bottom: 10px;
+    }
+    .apply-job-btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: #2b4eff;
+      color: #fff;
+      padding: 8px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .apply-job-btn:hover {
+      background: #1e3bcc;
+    }
+
+    /* ===== NEW SECTION ===== */
+    .career-extra-section {
+      padding: 70px 20px;
+      background: #f9f9ff;
+    }
+    .career-extra-container {
+      max-width: 1200px;
+      margin: auto;
+    }
+    .career-extra-job-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 25px;
+      margin-bottom: 60px;
+    }
+    .career-extra-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 30px 20px;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+    .career-extra-card:hover {
+      transform: translateY(-5px);
+    }
+    .career-extra-card i {
+      font-size: 40px;
+      color: #2b4eff;
+      margin-bottom: 10px;
+    }
+    .career-extra-card h4 {
+      font-size: 18px;
+      margin-bottom: 5px;
+      color: #000;
+    }
+    .career-extra-card p {
+      font-size: 15px;
+      color: #555;
+      margin-bottom: 10px;
+    }
+    .career-extra-btn {
+      display: inline-block;
+      background: #2b4eff;
+      color: #fff;
+      padding: 8px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* ===== Gallery & Text ===== */
+    .career-extra-gallery-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+    }
+    .career-extra-gallery {
+      flex: 1 1 55%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+    .career-extra-gallery img {
+      width: 100%;
+      border-radius: 10px;
+      height: 180px;
+      object-fit: cover;
+    }
+    .career-extra-text {
+      flex: 1 1 40%;
+    }
+    .career-extra-text h2 {
+      font-size: 28px;
+      color: #000;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .career-extra-text p {
+      font-size: 16px;
+      color: #444;
+      line-height: 1.6;
+    }
+
+    /*---------FOOTER-------------*/
+    
+    .footer-main {
+      background-color: #0b4b68;
+      color: #fff;
+      padding: 50px 10%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-col-set {
+      flex: 1 1 220px;
+      margin: 15px;
+    }
+
+    .footer-logo-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    .footer-logo-title img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #fff;
+      padding: 5px;
+    }
+
+    .footer-col-set h4 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .footer-col-set ul {
+      list-style: none;
+    }
+
+    .footer-col-set ul li {
+      margin: 8px 0;
+    }
+
+    .footer-col-set ul li a {
+      text-decoration: none;
+      color: #cfe6f3;
+      transition: 0.3s;
+    }
+
+    .footer-col-set ul li a:hover {
+      color: #fff;
+    }
+
+    .footer-contact p {
+      margin: 8px 0;
+      color: #cfe6f3;
+      line-height: 1.5;
+    }
+
+    .footer-contact i {
+      margin-right: 8px;
+      color: #fff;
+    }
+
+    /* -------- RESPONSIVE DESIGN -------- */
+    @media (max-width: 992px) {
+      .hero-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text {
+        margin-top: 20px;
+      }
+
+      .stats-section {
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .header-bar {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 10px;
+      }
+/* ABOUT HEADER */
+    .about-us-hero-section {
+        height: 300px;
+    }
+    .hero-title-text {
+        font-size: 2em;
+    }
+
+    /* CAREER HEADER */
+    .career-main-title {
+        font-size: 3em;
+    }
+
+    /* CONTACT HEADER */
+    .contact-hero-area {
+        height: 180px;
+    }
+    .contact-main-title {
+        font-size: 2em;
+    }
+      .stat-item {
+        width: 120px;
+        height: 120px;
+        font-size: 0.9rem;
+      }
+
+      .about-builder h2 {
+        font-size: 1.2rem;
+      }
+       .footer-main {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      .footer-col-set {
+        margin: 20px 0;
+      }
+
+      .footer-logo-title {
+        justify-content: center;
+      }
+    }

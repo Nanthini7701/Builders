@@ -1,0 +1,300 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #000;
+      background-color: #fff;
+    }
+
+    /* -------- NAVBAR -------- */
+    .header-bar {
+      background-color: #0b4b68;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 8%;
+      flex-wrap: wrap;
+    }
+
+    .logo-part {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo-part img {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: white;
+      padding: 5px;
+    }
+
+    .logo-part span {
+      font-size: 1.3rem;
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #cde6f3;
+    }
+
+    .login-btn a {
+      text-decoration: none;
+      color: white;
+      font-weight: 600;
+    }
+
+    .login-btn a span {
+      color: #ffdf70;
+    }
+
+
+/* ======================================= */
+/* 8. PROJECT SHOWCASE GRID */
+/* ======================================= */
+  /* ===== Banner ===== */
+    .career-page-banner {
+      position: relative;
+      text-align: center;
+      color: #fff;
+    }
+    .banner-media-wrapper img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      margin-bottom: 30px;
+    }
+    .blue-image-overlay-effect {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+    
+    }
+    .career-banner-text {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+    .career-subtitle, .career-subtitle-bottom {
+      font-size: 18px;
+      margin: 5px 0;
+    }
+    .career-main-title {
+      font-size: 48px;
+      margin: 10px 0;
+      font-weight: 700;
+    }
+
+.project-grid-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+   
+    gap: 40px;
+}
+.project-type-tile {
+    text-align: center;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.project-tile-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+.project-type-label {
+    font-size: 1.2em;
+    font-weight: 600;
+    padding: 15px 10px;
+    background-color: #fff;
+}
+
+    /*---------FOOTER-------------*/
+    
+    .footer-main {
+      background-color: #0b4b68;
+      color: #fff;
+      padding: 50px 10%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-col-set {
+      flex: 1 1 220px;
+      margin: 15px;
+    }
+
+    .footer-logo-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    .footer-logo-title img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #fff;
+      padding: 5px;
+    }
+
+    .footer-col-set h4 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .footer-col-set ul {
+      list-style: none;
+    }
+
+    .footer-col-set ul li {
+      margin: 8px 0;
+    }
+
+    .footer-col-set ul li a {
+      text-decoration: none;
+      color: #cfe6f3;
+      transition: 0.3s;
+    }
+
+    .footer-col-set ul li a:hover {
+      color: #fff;
+    }
+
+    .footer-contact p {
+      margin: 8px 0;
+      color: #cfe6f3;
+      line-height: 1.5;
+    }
+
+    .footer-contact i {
+      margin-right: 8px;
+      color: #fff;
+    }
+
+  @media (max-width: 1024px) {
+    /* Main Layout */
+    .jobs-grid-layout, .mvv-details-grid {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+    .portfolio-image-tiles, .project-grid-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Projects/Testimonials/Contact Stack */
+    .project-details-layout, .testimonial-card-media, .contact-form-info-container {
+        flex-direction: column;
+        max-width: 700px;
+    }
+    .contact-form-column {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+    }
+    
+    /* Life at Work */
+    .work-image-collage, .gallery-text-content {
+        width: 100%;
+    }
+    .gallery-container-flex {
+        flex-direction: column;
+    }
+    
+    /* Footer */
+    .footer-col {
+        width: 45%; 
+    }
+}
+
+@media (max-width: 768px) {
+    /* Header */
+    .main-header-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .primary-nav-links {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 5px;
+    }
+    .primary-nav-links a {
+        margin-left: 0;
+    }
+    .user-auth-area {
+        align-self: flex-end;
+    }
+
+    /* Banners */
+    .about-us-hero-section, .career-hero-banner, .project-banner-header {
+        height: 300px;
+    }
+    .hero-main-title, .career-page-title, .project-banner-title {
+        font-size: 2.5em;
+    }
+    .contact-hero-banner {
+        height: 200px;
+    }
+    .contact-page-title {
+        font-size: 2.5em;
+    }
+
+    /* Grids to single column */
+    .jobs-grid-layout, .portfolio-image-tiles, .project-grid-content {
+        grid-template-columns: 1fr;
+    }
+    .mvv-details-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Stats Bar */
+    .experience-stats-bar {
+        flex-wrap: wrap;
+    }
+    .stat-item {
+        width: 48%; 
+        margin-bottom: 15px;
+    }
+
+    /* Life at Work Gallery Stacked Rows */
+    .collage-row {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .collage-item-large, .collage-item-small, .collage-item-wide {
+        width: 100%;
+        height: 200px; 
+    }
+    
+    /* Footer */
+    .footer-col {
+        width: 100%;
+    }
+}

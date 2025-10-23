@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="CSS/login.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="auth-page-wrapper">
+        <div class="content-panel">
+            
+            <div class="illustration-area">
+                <div class="site-logo">
+                    <i class="fas fa-hammer fa-2x"></i> 
+                </div>
+                <img src="images/login.png" alt="Construction Site Login Illustration" class="main-illustration">
+            </div>
+
+            <div class="form-area">
+                <h1 class="form-title-heading">Login</h1>
+                
+                <form action="#" method="post" class="login-form-main">
+                    
+                    <div class="input-group-field">
+                        <label for="user_email" class="input-label">Email Address</label>
+                        <input type="email" id="user_email" name="email" required class="input-field">
+                    </div>
+                    
+                    <div class="input-group-field">
+                        <label for="user_password" class="input-label">Password</label>
+                        <input type="password" id="user_password" name="password" required class="input-field">
+                    </div>
+
+                    <div class="password-forgot-link">
+                        <a href="#" class="forgot-link-text">Forget password?</a>
+                    </div>
+
+                    <button type="submit" class="submit-button" onclick="window.location.href='index.html'">
+                        Login
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
